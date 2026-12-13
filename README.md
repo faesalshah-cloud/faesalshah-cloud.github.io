@@ -9,3 +9,10 @@ Open Settings → Pages → Build and deployment → Source → GitHub Actions. 
 Run `python -m http.server 8000` in the repository and open http://localhost:8000. Test search, category filters, mobile layout and dashboard links.
 
 All financial examples use synthetic data. Contact is through GitHub until approved contact details are supplied. No resume download is included without an approved CV.
+
+
+## Professional profile
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Shah%20Faisal-0A66C2?logo=linkedin)](https://www.linkedin.com/in/shahfaisal11/)
+
+[Shah Faisal | Finance & Analytics](https://faesalshah-cloud.github.io/)
