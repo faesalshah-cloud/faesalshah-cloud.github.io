@@ -21,6 +21,7 @@ jobs:
       - name: Validate portfolio
         run: |
           node --check app.js
+          python -m unittest discover -s tests -v
           python -c "from pathlib import Path; s=Path('index.html').read_text(); assert s.count('class=\"project\"') == 46; assert s.count('Launch dashboard') == 6; assert all(Path(p).exists() for p in ['styles.css','app.js','favicon.svg','robots.txt','sitemap.xml'])"
       - uses: actions/configure-pages@v5
       - name: Stage public assets
